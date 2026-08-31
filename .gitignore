@@ -1,0 +1,11 @@
+DOCUMENTATION.md
+.gradle/
+build/
+target/
+.idea/
+*.iml
+.DS_Store
+.classpath
+.project
+.settings/
+*.log
